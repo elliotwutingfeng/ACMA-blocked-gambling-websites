@@ -4,6 +4,7 @@
 ||133fun.com^$all
 ||13hellspin.com^$all
 ||155fun.com^$all
+||15winshark1.com^$all
 ||171fun.com^$all
 ||1neon54.com^$all
 ||1parimatchwin.com^$all
@@ -11,6 +12,7 @@
 ||1red.com^$all
 ||1trueblue.com^$all
 ||21bit1.com^$all
+||21bit12.com^$all
 ||21bit22.com^$all
 ||21bit6.com^$all
 ||21bit9.com^$all
@@ -156,6 +158,7 @@
 ||betwhale.ag^$all
 ||betzillo.cloud^$all
 ||betzillo.com^$all
+||betzillo.online^$all
 ||betzillo1.com^$all
 ||betzillo2.com^$all
 ||betzillo3.com^$all
@@ -164,6 +167,7 @@
 ||betzillo6.com^$all
 ||betzillo7.com^$all
 ||betzillo8.com^$all
+||betzillo9.com^$all
 ||bigredstag.com^$all
 ||billybillion.com^$all
 ||bitdreams.com^$all
@@ -340,6 +344,7 @@
 ||donbet.com^$all
 ||donbet.net^$all
 ||dragons-lots.com^$all
+||duel.com^$all
 ||dundeeslots.com^$all
 ||duospin-9008.com^$all
 ||duospin.com^$all
@@ -443,6 +448,7 @@
 ||frumzi-0064.com^$all
 ||frumzi1.com^$all
 ||ft43--fatpirate.com^$all
+||fuckingmeth.com^$all
 ||gambiva3.com^$all
 ||gambleonline.co^$all
 ||gametrueblue.com^$all
@@ -614,6 +620,7 @@
 ||jackpotjillvip.live^$all
 ||jackpotjillvip.me^$all
 ||jackpotjillvip.net^$all
+||jackpotjillvip.vip^$all
 ||jacksclub.io^$all
 ||jeetcity.com^$all
 ||jeetcity10.com^$all
@@ -636,6 +643,7 @@
 ||joefortune.ooo^$all
 ||joefortune.win^$all
 ||joefortune.zone^$all
+||joefortuneonlinepokies.club^$all
 ||joefortuneonlinepokies.com^$all
 ||joefortuneonlinepokies.eu^$all
 ||joefortuneonlinepokies.net^$all
@@ -674,6 +682,7 @@
 ||jokaviproom.vip^$all
 ||jokaviproom1.com^$all
 ||jokaviproom21.com^$all
+||jokaviproom777.com^$all
 ||joocasino.com^$all
 ||joocasino24.com^$all
 ||joocasino35.com^$all
@@ -868,6 +877,7 @@
 ||myempire1.com^$all
 ||mystake.com^$all
 ||n1bet.com^$all
+||n1bet10.com^$all
 ||n1bet2.com^$all
 ||n1bet3.com^$all
 ||n1bet4.com^$all
@@ -1273,6 +1283,7 @@
 ||rollingslots08.com^$all
 ||rollingslots15.com^$all
 ||rollingslots7.com^$all
+||rollingslots93.com^$all
 ||rollxo.com^$all
 ||rollxo.live^$all
 ||rollxo1.com^$all
@@ -1537,6 +1548,7 @@
 ||thepokies119.net^$all
 ||thepokies12.net^$all
 ||thepokies124.net^$all
+||thepokies126.net^$all
 ||thepokies14.net^$all
 ||thepokies15.net^$all
 ||thepokies17.net^$all
@@ -1641,6 +1653,7 @@
 ||vegasino6.com^$all
 ||vegasnow.com^$all
 ||vegasnow1.com^$all
+||vegasnow7.com^$all
 ||vegastars.com^$all
 ||vegastars1.com^$all
 ||vegastars10.com^$all
@@ -1745,6 +1758,7 @@
 ||winshark.com^$all
 ||winshark.store^$all
 ||winshark47.com^$all
+||winshark61.com^$all
 ||winspinsamurai.com^$all
 ||winspirit-au.com^$all
 ||winspirit.online^$all

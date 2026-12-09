@@ -4,6 +4,7 @@
 *://*.133fun.com/*
 *://*.13hellspin.com/*
 *://*.155fun.com/*
+*://*.15winshark1.com/*
 *://*.171fun.com/*
 *://*.1neon54.com/*
 *://*.1parimatchwin.com/*
@@ -11,6 +12,7 @@
 *://*.1red.com/*
 *://*.1trueblue.com/*
 *://*.21bit1.com/*
+*://*.21bit12.com/*
 *://*.21bit22.com/*
 *://*.21bit6.com/*
 *://*.21bit9.com/*
@@ -156,6 +158,7 @@
 *://*.betwhale.ag/*
 *://*.betzillo.cloud/*
 *://*.betzillo.com/*
+*://*.betzillo.online/*
 *://*.betzillo1.com/*
 *://*.betzillo2.com/*
 *://*.betzillo3.com/*
@@ -164,6 +167,7 @@
 *://*.betzillo6.com/*
 *://*.betzillo7.com/*
 *://*.betzillo8.com/*
+*://*.betzillo9.com/*
 *://*.bigredstag.com/*
 *://*.billybillion.com/*
 *://*.bitdreams.com/*
@@ -340,6 +344,7 @@
 *://*.donbet.com/*
 *://*.donbet.net/*
 *://*.dragons-lots.com/*
+*://*.duel.com/*
 *://*.dundeeslots.com/*
 *://*.duospin-9008.com/*
 *://*.duospin.com/*
@@ -444,6 +449,7 @@
 *://*.frumzi-0064.com/*
 *://*.frumzi1.com/*
 *://*.ft43--fatpirate.com/*
+*://*.fuckingmeth.com/*
 *://*.gambiva3.com/*
 *://*.gambleonline.co/*
 *://*.gametrueblue.com/*
@@ -613,6 +619,7 @@
 *://*.jackpotjillvip.live/*
 *://*.jackpotjillvip.me/*
 *://*.jackpotjillvip.net/*
+*://*.jackpotjillvip.vip/*
 *://*.jacksclub.io/*
 *://*.jeetcity.com/*
 *://*.jeetcity10.com/*
@@ -634,6 +641,7 @@
 *://*.joefortune.ooo/*
 *://*.joefortune.win/*
 *://*.joefortune.zone/*
+*://*.joefortuneonlinepokies.club/*
 *://*.joefortuneonlinepokies.com/*
 *://*.joefortuneonlinepokies.eu/*
 *://*.joefortuneonlinepokies.net/*
@@ -672,6 +680,7 @@
 *://*.jokaviproom.vip/*
 *://*.jokaviproom1.com/*
 *://*.jokaviproom21.com/*
+*://*.jokaviproom777.com/*
 *://*.joocasino.com/*
 *://*.joocasino24.com/*
 *://*.joocasino35.com/*
@@ -866,6 +875,7 @@
 *://*.myempire1.com/*
 *://*.mystake.com/*
 *://*.n1bet.com/*
+*://*.n1bet10.com/*
 *://*.n1bet2.com/*
 *://*.n1bet3.com/*
 *://*.n1bet4.com/*
@@ -1271,6 +1281,7 @@
 *://*.rollingslots08.com/*
 *://*.rollingslots15.com/*
 *://*.rollingslots7.com/*
+*://*.rollingslots93.com/*
 *://*.rollxo.com/*
 *://*.rollxo.live/*
 *://*.rollxo1.com/*
@@ -1535,6 +1546,7 @@
 *://*.thepokies119.net/*
 *://*.thepokies12.net/*
 *://*.thepokies124.net/*
+*://*.thepokies126.net/*
 *://*.thepokies14.net/*
 *://*.thepokies15.net/*
 *://*.thepokies17.net/*
@@ -1639,6 +1651,7 @@
 *://*.vegasino6.com/*
 *://*.vegasnow.com/*
 *://*.vegasnow1.com/*
+*://*.vegasnow7.com/*
 *://*.vegastars.com/*
 *://*.vegastars1.com/*
 *://*.vegastars10.com/*
@@ -1743,6 +1756,7 @@
 *://*.winshark.com/*
 *://*.winshark.store/*
 *://*.winshark47.com/*
+*://*.winshark61.com/*
 *://*.winspinsamurai.com/*
 *://*.winspirit-au.com/*
 *://*.winspirit.online/*
